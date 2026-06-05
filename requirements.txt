@@ -1,0 +1,6 @@
+curl_cffi
+folium
+playwright
+playwright-stealth
+nodriver
+browser_cookie3

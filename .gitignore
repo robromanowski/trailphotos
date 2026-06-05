@@ -1,0 +1,13 @@
+# Secrets — never commit (AllTrails/DataDome auth)
+cookies.json
+config.json
+
+# Local scraper artifacts
+cache/
+debug/
+backups/
+__pycache__/
+streamlit/
+*.pyc
+
+# Keep docs/ (the published static site) and map.py tracked
